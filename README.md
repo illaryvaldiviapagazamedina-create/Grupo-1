@@ -1,9 +1,7 @@
-Markdown
-[4/12, 4:17 p.m.] Rovania: # Sistematización de Métodos Estadísticos
+# Sistematización de Métodos Estadísticos
 ## Descripción del proyecto
 Repositorio destinado a la documentación del proceso de
-análisis de datos mediante métodos estadísticos, utilizando
-[4/12, 4:18 p.m.] Rovania: documentos reproducibles.
+análisis de datos mediante métodos estadísticos
 ## Objetivo general
 Sistematizar los procedimientos de análisis estadístico
 para facilitar la interpretación, organización y
